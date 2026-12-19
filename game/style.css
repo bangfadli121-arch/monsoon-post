@@ -1,0 +1,9 @@
+html, body { margin:0; padding:0; height:100%; background:#0a1820; overflow:hidden; }
+#stage { height:100%; display:flex; align-items:center; justify-content:center;
+  background: radial-gradient(120% 120% at 50% 30%, #17303c 0%, #0a1820 70%); }
+canvas { display:block; border-radius:6px; box-shadow:0 18px 70px rgba(0,0,0,.55); }
+
+#wrap { position:relative; }
+#wrap canvas { position:absolute; inset:0; }
+#wrap { border-radius:6px; box-shadow:0 18px 70px rgba(0,0,0,.55); overflow:hidden; }
+#gl { z-index:0; } #game { z-index:1; box-shadow:none; }
